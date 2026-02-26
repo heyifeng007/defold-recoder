@@ -1,0 +1,26 @@
+go.property("distance", 300)
+go.property("duration", 2.0)
+
+function init(self)
+	self.initial_x = go.get_position().x
+	self.time = 0
+	-- 使用 timer 模拟帧更新来实现移动
+	-- 每 0.016 秒 (约 60FPS) 更新一次位置
+	self.timer_handle = timer.delay(0.016, true, function(self, handle, time_elapsed)
+		self.time = self.time + 0.016
+		-- 使用 sin 函数计算偏移，实现平滑的往返运动 (PingPong)
+		-- (sin(t) + 1) / 2 将值域从 [-1, 1] 映射到 [0, 1]
+		local t = (self.time / self.duration) * math.pi
+		local progress = (math.sin(t - math.pi / 2) + 1) / 2
+		
+		local pos = go.get_position()
+		pos.x = self.initial_x + progress * self.distance
+		go.set_position(pos)
+	end)
+end
+
+function final(self)
+	if self.timer_handle then
+		timer.cancel(self.timer_handle)
+	end
+end

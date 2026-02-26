@@ -1,0 +1,5 @@
+script: "/example/recordrender.render_script"
+render_resources {
+  name: "sprite"
+  path: "/example/screenquad.material"
+}

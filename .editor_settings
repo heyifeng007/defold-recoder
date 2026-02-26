@@ -1,0 +1,131 @@
+{
+  :bundle {
+    :android {
+      :architectures #{
+        "arm64-android"
+      }
+      :build_report false
+      :bundle_format #{
+        "apk"
+      }
+      :contentless false
+      :install true
+      :key-pass ""
+      :keystore ""
+      :keystore-pass ""
+      :launch true
+      :liveupdate false
+      :texture_compression "enabled"
+      :variant "debug"
+      :with_symbols true
+    }
+    :last-bundle-command :project.bundle-android
+    :output-directory "E:\\DefoldProjects\\MaskDemo\\build"
+  }
+  :code {
+    :find {
+      :term "to_quad"
+    }
+  }
+  :search-in-files {
+    :exts ""
+    :include-libraries true
+    :term ".ppm"
+  }
+  :workflow {
+    :recent-files [
+      [
+        "/screenrecorder/api/screenrecorder.script_api"
+        :code
+      ]
+      [
+        "/spritemask/assets/test.atlas"
+        :scene
+      ]
+      [
+        "/spritemask/spritemask_quad.collection"
+        :scene
+      ]
+      [
+        "/input/game.input_binding"
+        :cljfx-form-view
+      ]
+      [
+        "/game.project"
+        :cljfx-form-view
+      ]
+      [
+        "/screenrecorder/src/android/java/extension/screenrecorder/Utils.java"
+        :code
+      ]
+      [
+        "/screenrecorder/src/screenrecorder_desktop.cpp"
+        :code
+      ]
+      [
+        "/screenrecorder/src/android/java/extension/screenrecorder/ScreenRecorder.java"
+        :code
+      ]
+      [
+        "/builtins/materials/sprite.fp"
+        :code
+      ]
+      [
+        "/builtins/materials/sprite.material"
+        :cljfx-form-view
+      ]
+      [
+        "/spritemask/test.script"
+        :code
+      ]
+      [
+        "/spritemask/materials/quad.material"
+        :cljfx-form-view
+      ]
+      [
+        "/spritemask/materials/quad.vp"
+        :code
+      ]
+      [
+        "/spritemask/materials/quad.fp"
+        :code
+      ]
+      [
+        "/spritemask/mover.script"
+        :code
+      ]
+      [
+        "/example/example.script"
+        :code
+      ]
+      [
+        "/example/mover.script"
+        :code
+      ]
+      [
+        "/example/screenquad.material"
+        :cljfx-form-view
+      ]
+      [
+        "/spritemask/render/postprocess.render_script"
+        :code
+      ]
+      [
+        "/spritemask/render/postprocess.render"
+        :cljfx-form-view
+      ]
+      [
+        "/example/assets/test.atlas"
+        :scene
+      ]
+      [
+        "/spritemask/spritemask.collection"
+        :scene
+      ]
+      [
+        "/screenrecorder/src/desktop/screenrecorder.cpp"
+        :code
+      ]
+    ]
+  }
+}

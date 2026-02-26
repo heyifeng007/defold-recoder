@@ -1,0 +1,7 @@
+images {
+  image: "/example/assets/images/back.jpg"
+}
+images {
+  image: "/example/assets/images/box.png"
+}
+extrude_borders: 1
